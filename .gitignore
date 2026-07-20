@@ -38,3 +38,8 @@ pnpm-debug.log*
 # OS metadata files
 .DS_Store
 Thumbs.db
+
+# Project specific ignores
+backend/
+docs/
+shared/
